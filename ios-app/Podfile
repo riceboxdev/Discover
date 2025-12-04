@@ -1,0 +1,12 @@
+platform :ios, '14.0'
+
+target 'DiscoverApp' do
+  pod 'Firebase/Core'
+  pod 'Firebase/Auth'
+  pod 'Firebase/Firestore'
+  pod 'Firebase/Storage'
+  pod 'GoogleSignIn'
+  
+  # Recommended: image caching
+  pod 'Kingfisher'
+end

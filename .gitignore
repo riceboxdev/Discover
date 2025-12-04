@@ -1,0 +1,49 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Firebase
+.firebaserc
+firebase-debug.log
+functions/.runtimeconfig.json
+
+# Dependencies
+node_modules/
+.pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# iOS
+ios-app/Pods/
+ios-app/.xcodeproj/xcuserdata/
+ios-app/build/
+ios-app/DerivedData/
+ios-app/*.mobileprovision
+ios-app/*.ipa
+GoogleService-Info.plist
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.*.swp
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Temporary
+tmp/
+temp/
